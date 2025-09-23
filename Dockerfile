@@ -7,6 +7,7 @@ ENV PATH $MAVEN_HOME/bin:$PATH
 WORKDIR /workspace/app
 
 
+
 COPY pom.xml .
 COPY src src
 RUN mvn install -DskipTests
